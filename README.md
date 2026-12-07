@@ -24,7 +24,7 @@ Five systems in daily use in Aramco’s Community Services Department: the dashb
 
 ## Research and independent projects
 
-<a href="https://malnahash.github.io/#neural"><img src="assets/cards/neural.png" width="100%" alt="Self-Evolving Neural Networks, capstone research in progress: an evolutionary search guided by machine-learning predictors to find neural networks that are accurate, robust, and cheap, across 6,466 unique architectures."></a>
+<a href="https://malnahash.github.io/#neural"><img src="assets/cards/neural.png" width="100%" alt="Self-Evolving Neural Networks, capstone research at the University of Arizona: an evolutionary search guided by a machine-learning predictor that finds neural networks that are accurate, robust to attacks, and cheap to run. Up to 45% fewer evaluations and 1.6 to 2.5 times more best trade-offs found."></a>
 
 <p>
   <a href="https://malnahash.github.io/#moneyball"><img src="assets/cards/moneyball.png" width="49%" alt="Moneyball in Soccer: models market value for 17,000+ players to find underpriced ones. R² 0.985 on held-out data."></a>
